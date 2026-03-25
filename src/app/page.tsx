@@ -12,7 +12,7 @@ import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarS
 import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
-import { Award, Cog, Target, Users } from "lucide-react";
+import { Award, Cog, Target, Users, Sparkles, Palette, Code, ShieldCheck, TrendingUp } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -122,35 +122,35 @@ export default function LandingPage() {
           title: "Product Strategy & Planning",
           description: "We help organizations define the right roadmap, validate priorities, and align technology investments with business outcomes.",
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BRQDoIB9NyK61wKPrMx774LuGA/an-abstract-illustration-representing-pr-1774449395991-eee2a367.png",
-          buttonIcon: "Sparkles",
+          buttonIcon: Sparkles,
           buttonHref: "#contact",
         },
         {
           title: "UI/UX & Experience Design",
           description: "From concept to prototype, we design intuitive digital experiences that feel modern, fast, and built for real users.",
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BRQDoIB9NyK61wKPrMx774LuGA/an-illustration-depicting-ui-ux-and-expe-1774449397966-66e5cefb.png",
-          buttonIcon: "Palette",
+          buttonIcon: Palette,
           buttonHref: "#contact",
         },
         {
           title: "Custom Software Development",
           description: "AERRATRIC TECHNOLOGY INC builds scalable web, mobile, cloud, and AI-powered solutions tailored to each client’s workflow.",
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BRQDoIB9NyK61wKPrMx774LuGA/a-visual-representation-of-custom-softwa-1774449397060-51183640.png",
-          buttonIcon: "Code",
+          buttonIcon: Code,
           buttonHref: "#contact",
         },
         {
           title: "Support & Optimization",
           description: "We keep systems secure, reliable, and performing at a high level with proactive support and infrastructure management.",
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BRQDoIB9NyK61wKPrMx774LuGA/an-illustration-showing-software-support-1774449397700-ccf5af8a.png",
-          buttonIcon: "ShieldCheck",
+          buttonIcon: ShieldCheck,
           buttonHref: "#contact",
         },
         {
           title: "Growth & Modernization",
           description: "We modernize legacy systems and build scalable architecture that supports future growth without slowing the business down.",
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BRQDoIB9NyK61wKPrMx774LuGA/a-dynamic-illustration-for-growth-and-mo-1774449397003-7f5a26d8.png",
-          buttonIcon: "TrendingUp",
+          buttonIcon: TrendingUp,
           buttonHref: "#contact",
         },
       ]}
